@@ -53,7 +53,7 @@ It's important to define the JSON as follow:
 ```
 `listener`:
 - Is `dict` that will contain all the observed data
-- Each data are associated with a `list` which can be define like [here](###JSON-with-remote-option-for-Listener-module) in the case of a remote communicaiton
+- Each data are associated with a `list` which can be define like [here](#JSON-with-remote-option-for-Listener-module) in the case of a remote communicaiton
 
 ### Sender module
 ```python
