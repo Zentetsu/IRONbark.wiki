@@ -4,4 +4,4 @@
     * [Tutorial](https://github.com/Zentetsu/IRONBark/wiki/Tutorial)
   * Module
     * [SharedMemory](https://github.com/Zentetsu/IRONBark/wiki/SharedMemory)
-    * [SMError](https://github.com/Zentetsu/IRONBark/wiki/SMError)
+    * [IRONError](https://github.com/Zentetsu/IRONBark/wiki/SMError)
