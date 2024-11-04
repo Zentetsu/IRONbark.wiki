@@ -19,7 +19,7 @@ Structure:
 - `listener`: Define the `SharedMemory` that will be observed
 
 Optional:
-- `remote`: This option can be defined in a case of remote communication between module [see here](###JSON-with-remote-option-for-Sender-module)
+- `remote`: This option can be defined in a case of remote communication between module [see here](#JSON-with-remote-option-for-Sender-module)
 
 ### Sender Module
 __WARNING__: Be careful with the initial size of shared_data as it cannot be changed dynamically. 
