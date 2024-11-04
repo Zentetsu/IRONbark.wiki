@@ -5,10 +5,10 @@ For a quick introduction, please refer to the [Tutorial](source/notes/tutorial.m
 
 # Getting Started
 
-* [Installation instructions](install.md)
-* [Tutorial](tutorial.md)
+* [Installation](https://github.com/Zentetsu/IRONBark/wiki/Installation)
+* [Tutorial](https://github.com/Zentetsu/IRONBark/wiki/Tutorial)
 
 # Package Reference
 
-* [Module Class](Module.md)
-* [IRONError exception](IRONError.md)
+* [SharedMemory](https://github.com/Zentetsu/IRONBark/wiki/SharedMemory)
+* [IRONError](https://github.com/Zentetsu/IRONBark/wiki/IRONError)
