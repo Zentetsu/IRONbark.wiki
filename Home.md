@@ -10,5 +10,5 @@ For a quick introduction, please refer to the [Tutorial](source/notes/tutorial.m
 
 # Package Reference
 
-* [Module](https://github.com/Zentetsu/IRONBark/wiki/Module)
+* [Module Class](https://github.com/Zentetsu/IRONBark/wiki/Module)
 * [IRONError](https://github.com/Zentetsu/IRONBark/wiki/IRONError)
