@@ -10,5 +10,5 @@ For a quick introduction, please refer to the [Tutorial](source/notes/tutorial.m
 
 # Package Reference
 
-* [SharedMemory](https://github.com/Zentetsu/IRONBark/wiki/SharedMemory)
+* [Module](https://github.com/Zentetsu/IRONBark/wiki/Module)
 * [IRONError](https://github.com/Zentetsu/IRONBark/wiki/IRONError)
