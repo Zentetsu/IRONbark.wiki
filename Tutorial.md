@@ -22,6 +22,7 @@ Optional:
 - `remote`: This option can be defined in a case of remote communication between module [see here](###JSON-with-remote-option-for-Sender-module)
 
 ### Sender Module
+__WARNING__: Be careful with the initial size of shared_data as it cannot be changed dynamically. 
 ```python
 from IRONBark import Module
 
@@ -68,6 +69,7 @@ shared_data = m.getValue("sender_1")
 m.stopModule()
 ```
 It's only possible to update the data from the `SharedMemory` from the Listener side during a local communication
+
 
 ## Additional examples
 ### JSON with remote option for Sender module
