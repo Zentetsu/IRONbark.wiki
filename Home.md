@@ -11,4 +11,4 @@ For a quick introduction, please refer to the [Tutorial](source/notes/tutorial.m
 # Package Reference
 
 * [Module Class](Module.md)
-* [SMError exception](IRONError.md)
+* [IRONError exception](IRONError.md)
