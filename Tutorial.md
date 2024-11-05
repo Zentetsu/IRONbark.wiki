@@ -22,7 +22,8 @@ Optional:
 - `remote`: This option can be defined in a case of remote communication between module [see here](#JSON-with-remote-option-for-Sender-module)
 
 ### Sender Module
-__WARNING__: Be careful with the initial size of shared_data as it cannot be changed dynamically. 
+__WARNING__: Be careful with the initial size of a shared data as it cannot be changed dynamically. 
+__WARNING__: It's possible to assign a specific size by using the option `size`. However, it can be only used with a JSON file.
 ```python
 from IRONBark import Module
 
