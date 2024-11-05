@@ -22,8 +22,7 @@ Optional:
 - `remote`: This option can be defined in a case of remote communication between module [see here](#JSON-with-remote-option-for-Sender-module)
 
 ### Sender Module
-__WARNING__: Be careful with the initial size of a shared data as it cannot be changed dynamically. 
-__WARNING__: It's possible to assign a specific size by using the option `size`. However, it can be only used with a JSON file.
+__WARNING__: Be careful with the initial size of a shared data as it cannot be changed dynamically. It's possible to assign a specific size by using the option `size`. However, it can be only used with a JSON file.
 ```python
 from IRONBark import Module
 
@@ -53,7 +52,7 @@ It's important to define the JSON as follow:
 }
 ```
 `listener`:
-- Is `dict` that will contain all the observed data
+- Is a `dict` that will contain all the observed data
 - Each data are associated with a `list` which can be define like [here](#JSON-with-remote-option-for-Listener-module) in the case of a remote communicaiton
 
 ### Sender module
