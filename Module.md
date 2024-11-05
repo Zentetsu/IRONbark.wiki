@@ -110,7 +110,7 @@ Remove a Shared Memory Client.
 def getLSName(listener: bool = True, sender: bool = True) -> list
 ```
 
-Return al liste that contains name of sender and listener.
+Return a list that contains name of sender and listener.
 
 **Arguments**:
 
