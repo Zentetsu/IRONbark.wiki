@@ -29,6 +29,9 @@ from IRONBark import Module
 # Initialize Module 1 and create the associated SharedMemory
 m = Module(file="Module_1.json")
 
+# Make the SharedMemory available
+m.startModule()
+
 # Get a copy of the stored data from the SharedMemory
 shared_data = m.getValue("sender_1")
 
@@ -59,8 +62,11 @@ It's important to define the JSON as follow:
 ```python
 from IRONBark import Module
 
-# Initialize Module 1 and read the associated SharedMemory
+# Initialize Module 1 to be ready to access to the SharedMemory
 m = Module(file="Module_2.json")
+
+# Attempt to link and access to the SharedMemory
+m.startModule()
 
 # Get a copy of the stored data from the SharedMemory only if the sahred space is already created
 shared_data = m.getValue("sender_1")
