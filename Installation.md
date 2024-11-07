@@ -1,5 +1,3 @@
-# Installation
-
 ## Installing the library
 ```console
 > pip install IRONBark
