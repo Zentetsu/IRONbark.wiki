@@ -1,4 +1,3 @@
-# Tutorial
 Short example of Sender-Listener (Publisher-Subscriber) communication.
 
 ## Sender side
